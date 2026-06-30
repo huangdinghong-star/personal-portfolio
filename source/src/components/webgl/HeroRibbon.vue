@@ -11,6 +11,9 @@ const cards = [
   { title: "Peony", subtitle: "Typography Study", image: "/user-content/ppt-media/image11.jpeg", accent: "#f7e2d7" },
   { title: "Layout", subtitle: "Card System", image: "/user-content/ppt-media/image12.jpeg", accent: "#d42121" },
   { title: "Almond", subtitle: "Package Poster", image: "/user-content/ppt-media/image13.jpeg", accent: "#f5c13b" },
+  { title: "Food", subtitle: "Poster Illustration", image: "/user-content/ppt-media/image6.jpeg", accent: "#f08d4f" },
+  { title: "Breakfast", subtitle: "Character Poster", image: "/user-content/ppt-media/image7.jpeg", accent: "#f7d59c" },
+  { title: "Motion", subtitle: "Life Series", image: "/user-content/ppt-media/image9.jpeg", accent: "#4b80df" },
 ];
 
 const makeCardTexture = (THREE, item) => {
@@ -69,49 +72,47 @@ const makeCardTexture = (THREE, item) => {
 };
 
 const el = useThreeCanvas(({ THREE, scene, camera }) => {
-  camera.position.set(0, -3, 48);
-  camera.rotation.x = -0.1;
+  camera.position.set(0, -1.6, 38);
+  camera.rotation.x = -0.06;
   const group = new THREE.Group();
-  group.rotation.z = -0.34;
-  group.rotation.x = -0.18;
-  group.position.set(2.6, -3.1, 0);
+  group.rotation.z = -0.08;
+  group.rotation.x = -0.08;
+  group.position.set(2.4, -2.4, 0);
   scene.add(group);
 
-  const layout = [
-    [-10.8, -0.65, -4.2, -0.68, 0.86],
-    [-5.2, -0.08, -0.6, -0.48, 0.48],
-    [0.7, 0.34, 1.1, -0.28, 0.08],
-    [6.6, 0.22, -0.4, -0.1, -0.34],
-    [12.4, -0.45, -3.5, 0.08, -0.74],
-  ];
+  const radius = 10.2;
   const meshes = cards.map((item, index) => {
     const texture = makeCardTexture(THREE, item);
-    const geometry = new THREE.PlaneGeometry(5.8, 8.32, 16, 2);
-    const material = new THREE.MeshBasicMaterial({ map: texture, side: THREE.DoubleSide });
+    const geometry = new THREE.PlaneGeometry(4.55, 6.52, 16, 2);
+    const material = new THREE.MeshBasicMaterial({ map: texture, transparent: true, opacity: 1, side: THREE.DoubleSide });
     const mesh = new THREE.Mesh(geometry, material);
-    const [x, y, z, rz, ry] = layout[index];
-    mesh.position.set(x, y, z);
-    mesh.rotation.y = ry;
-    mesh.rotation.z = rz;
+    const angle = (index / cards.length) * Math.PI * 2;
+    mesh.position.set(Math.sin(angle) * radius, Math.sin(index * 1.7) * 0.8, Math.cos(angle) * radius);
+    mesh.rotation.y = angle + Math.PI;
+    mesh.rotation.z = Math.sin(index) * 0.08;
     group.add(mesh);
-    return { mesh, base: layout[index] };
+    return { mesh, material, angle, y: mesh.position.y, rz: mesh.rotation.z };
   });
 
   return {
     update(time, pointer) {
       const scroll = Math.min(1, window.scrollY / Math.max(1, window.innerHeight));
-      group.rotation.y += (pointer.x * 0.16 - group.rotation.y) * 0.045;
-      group.rotation.x += (-0.18 + pointer.y * 0.08 - group.rotation.x) * 0.045;
-      group.position.x += (2.6 + pointer.x * 0.7 - group.position.x) * 0.04;
-      group.position.y += (-3.1 - scroll * 2.2 - group.position.y) * 0.04;
+      const spin = time * 0.34 + pointer.x * 0.36 + scroll * 0.8;
+      group.rotation.x += (-0.08 + pointer.y * 0.08 - group.rotation.x) * 0.045;
+      group.rotation.z += (-0.08 + pointer.x * 0.025 - group.rotation.z) * 0.04;
+      group.position.x += (2.4 + pointer.x * 0.85 - group.position.x) * 0.04;
+      group.position.y += (-2.4 - scroll * 1.8 - group.position.y) * 0.04;
       meshes.forEach((item, index) => {
-        const [x, y, z, rz, ry] = item.base;
-        const loop = Math.sin(time * 0.36 + index * 1.4);
-        const drift = scroll * (index - 2) * 0.52;
-        item.mesh.position.set(x + drift + loop * 0.26, y + Math.sin(time * 0.65 + index) * 0.2, z);
-        item.mesh.rotation.y = ry + loop * 0.08 + pointer.x * 0.06;
-        item.mesh.rotation.z = rz + Math.sin(time * 0.32 + index) * 0.025;
-        item.mesh.renderOrder = index;
+        const angle = item.angle + spin;
+        const x = Math.sin(angle) * radius;
+        const z = Math.cos(angle) * radius;
+        const front = (Math.cos(angle) + 1) * 0.5;
+        item.mesh.position.set(x, item.y + Math.sin(time * 0.9 + index) * 0.28, z);
+        item.mesh.rotation.y = angle + Math.PI;
+        item.mesh.rotation.z = item.rz + Math.sin(time * 0.55 + index) * 0.035;
+        item.mesh.scale.setScalar(0.82 + front * 0.32);
+        item.material.opacity = 0.38 + front * 0.62;
+        item.mesh.renderOrder = Math.round(front * 100);
       });
     },
   };

@@ -5,9 +5,17 @@
   "scripts": {
     "capture": "node tools/scrape-follow-art.js",
     "build:snapshot": "node tools/build-static-snapshot.js",
-    "start": "node tools/static-server.js"
+    "start": "node tools/static-server.js",
+    "dev": "node tools/run-vite.js --config source/vite.config.js --host 127.0.0.1",
+    "build": "node tools/run-vite.js build --config source/vite.config.js",
+    "preview": "node tools/run-vite.js preview --config source/vite.config.js --host 127.0.0.1",
+    "audit:source": "node tools/source-audit.js"
   },
   "dependencies": {
-    "playwright-core": "^1.61.1"
+    "@vitejs/plugin-vue": "^6.0.7",
+    "playwright-core": "^1.61.1",
+    "three": "^0.185.0",
+    "vite": "^8.1.0",
+    "vue": "^3.5.39"
   }
 }

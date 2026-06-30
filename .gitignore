@@ -3,3 +3,5 @@ node_modules/
 .env.*
 *.log
 recovered/server.pid
+recovered/source-server.pid
+dist-source/

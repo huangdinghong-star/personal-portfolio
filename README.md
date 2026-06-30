@@ -19,6 +19,8 @@ Cloudflare challenge and beacon scripts are removed from the local snapshot. Ema
 
 ## Run Locally
 
+Exact production snapshot:
+
 ```bash
 pnpm start
 ```
@@ -33,6 +35,24 @@ If `pnpm` is unavailable, use Node directly:
 
 ```bash
 node tools/static-server.js
+```
+
+Maintainable Vue source reconstruction:
+
+```bash
+node tools/run-vite.js --config source/vite.config.js --host 127.0.0.1
+```
+
+The source dev server runs at:
+
+```text
+http://127.0.0.1:5173/
+```
+
+Build the source reconstruction:
+
+```bash
+node tools/run-vite.js build --config source/vite.config.js
 ```
 
 ## Rebuild The Static Snapshot
@@ -56,4 +76,9 @@ Network access and browser launch permissions may be required. The captured file
 
 ## Current Status
 
-This is not yet hand-authored Nuxt/Vue source. It is a working static reconstruction from production bundles and assets. The next recovery phase is to decompile/organize the Nuxt bundles into maintainable Vue components, composables, styles, and asset folders.
+There are now two recovered outputs:
+
+1. `public/` is the exact static production snapshot and should be used as the safest immediate fallback/deployable artifact.
+2. `source/` is a maintainable Vue/Vite reconstruction with componentized landing sections and first-pass Three.js WebGL recreations.
+
+The source version builds successfully and has automated screenshot evidence in `docs/recovery/source-audit/`.

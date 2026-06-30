@@ -1,8 +1,8 @@
-<template>
+﻿<template>
   <CurvedImage
-    src="/_ipx/v_1781268325088&w_2920&f_avif/images/landing/7.connectory/image.png"
+    src="/user-content/ppt-slides/slide-08.png"
     :width="7"
-    :height="3.85"
+    :height="3.94"
     :radius="6.3"
     :rotation="[0.24, 1.1, -0.04]"
     :position="[0, 0, 0]"

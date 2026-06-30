@@ -1,12 +1,11 @@
-<template>
+﻿<template>
   <section id="about" class="section intro-section">
     <div class="intro-section__title-wrap">
-      <h1 class="mega-title intro-section__title">FOLLOW.ART</h1>
+      <h1 class="mega-title intro-section__title">作品集</h1>
       <HeroRibbon class="intro-section__ribbon" />
     </div>
     <p class="intro-section__tagline text-block">
-      One Card.<br />
-      Share it. Be noticed. Be supported
+      黄定红<br />海报调研与视觉设计整理
     </p>
   </section>
 </template>

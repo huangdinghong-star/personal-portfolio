@@ -1,0 +1,389 @@
+{
+  "source": "D:\\黄定红\\Documents\\黄定红2403海报调研.pptx",
+  "slides": [
+    {
+      "slide": 1,
+      "texts": [
+        ".",
+        "作品集"
+      ],
+      "shapes": [
+        {
+          "name": "文本框 12",
+          "placeholder": "",
+          "text": "."
+        },
+        {
+          "name": "矩形 3",
+          "placeholder": "",
+          "text": "作品集"
+        }
+      ],
+      "pictures": [
+        {
+          "name": "图片 4",
+          "rid": "rId2",
+          "sitePath": "/user-content/ppt-media/image1.png"
+        },
+        {
+          "name": "图片 6",
+          "rid": "rId4",
+          "sitePath": "/user-content/ppt-media/image2.png"
+        },
+        {
+          "name": "图片 7",
+          "rid": "rId4",
+          "sitePath": "/user-content/ppt-media/image2.png"
+        },
+        {
+          "name": "图片 9",
+          "rid": "rId5",
+          "sitePath": "/user-content/ppt-media/image3.png"
+        },
+        {
+          "name": "图片 10",
+          "rid": "rId7",
+          "sitePath": "/user-content/ppt-media/image4.gif"
+        },
+        {
+          "name": "图片 11",
+          "rid": "rId7",
+          "sitePath": "/user-content/ppt-media/image4.gif"
+        },
+        {
+          "name": "图片 1",
+          "rid": "rId2",
+          "sitePath": "/user-content/ppt-media/image1.png"
+        }
+      ]
+    },
+    {
+      "slide": 2,
+      "texts": [
+        "黄定红",
+        ".",
+        "姓名：",
+        "：阅读策略单"
+      ],
+      "shapes": [
+        {
+          "name": "矩形 2",
+          "placeholder": "",
+          "text": "黄定红"
+        },
+        {
+          "name": "文本框 4",
+          "placeholder": "",
+          "text": "."
+        },
+        {
+          "name": "文本框 19",
+          "placeholder": "",
+          "text": "姓名："
+        },
+        {
+          "name": "文本框 19",
+          "placeholder": "",
+          "text": "：阅读策略单"
+        }
+      ],
+      "pictures": []
+    },
+    {
+      "slide": 3,
+      "texts": [
+        ".",
+        "目录：",
+        "P2：字体设计",
+        "P1：广告设计",
+        "P3：版式设计"
+      ],
+      "shapes": [
+        {
+          "name": "文本框 10",
+          "placeholder": "",
+          "text": "."
+        },
+        {
+          "name": "文本框 1",
+          "placeholder": "",
+          "text": "目录："
+        },
+        {
+          "name": "文本框 1",
+          "placeholder": "",
+          "text": "P2：字体设计"
+        },
+        {
+          "name": "文本框 1",
+          "placeholder": "",
+          "text": "P1：广告设计"
+        },
+        {
+          "name": "文本框 1",
+          "placeholder": "",
+          "text": "P3：版式设计"
+        }
+      ],
+      "pictures": []
+    },
+    {
+      "slide": 4,
+      "texts": [
+        "."
+      ],
+      "shapes": [
+        {
+          "name": "文本框 17",
+          "placeholder": "",
+          "text": "."
+        }
+      ],
+      "pictures": [
+        {
+          "name": "图片 3",
+          "rid": "rId2",
+          "sitePath": "/user-content/ppt-media/image5.jpeg"
+        },
+        {
+          "name": "图片 7",
+          "rid": "rId3",
+          "sitePath": "/user-content/ppt-media/image6.jpeg"
+        },
+        {
+          "name": "图片 9",
+          "rid": "rId4",
+          "sitePath": "/user-content/ppt-media/image7.jpeg"
+        }
+      ]
+    },
+    {
+      "slide": 5,
+      "texts": [
+        "."
+      ],
+      "shapes": [
+        {
+          "name": "文本框 8",
+          "placeholder": "",
+          "text": "."
+        }
+      ],
+      "pictures": [
+        {
+          "name": "图片 3",
+          "rid": "rId2",
+          "sitePath": "/user-content/ppt-media/image8.jpeg"
+        },
+        {
+          "name": "图片 6",
+          "rid": "rId3",
+          "sitePath": "/user-content/ppt-media/image9.jpeg"
+        },
+        {
+          "name": "图片 8",
+          "rid": "rId4",
+          "sitePath": "/user-content/ppt-media/image10.jpeg"
+        }
+      ]
+    },
+    {
+      "slide": 6,
+      "texts": [
+        "."
+      ],
+      "shapes": [
+        {
+          "name": "文本框 11",
+          "placeholder": "",
+          "text": "."
+        }
+      ],
+      "pictures": [
+        {
+          "name": "图片 3",
+          "rid": "rId2",
+          "sitePath": "/user-content/ppt-media/image11.jpeg"
+        },
+        {
+          "name": "图片 7",
+          "rid": "rId3",
+          "sitePath": "/user-content/ppt-media/image12.jpeg"
+        }
+      ]
+    },
+    {
+      "slide": 7,
+      "texts": [
+        "."
+      ],
+      "shapes": [
+        {
+          "name": "文本框 8",
+          "placeholder": "",
+          "text": "."
+        }
+      ],
+      "pictures": [
+        {
+          "name": "图片 3",
+          "rid": "rId2",
+          "sitePath": "/user-content/ppt-media/image13.jpeg"
+        }
+      ]
+    },
+    {
+      "slide": 8,
+      "texts": [],
+      "shapes": [],
+      "pictures": []
+    },
+    {
+      "slide": 9,
+      "texts": [
+        "."
+      ],
+      "shapes": [
+        {
+          "name": "文本框 18",
+          "placeholder": "",
+          "text": "."
+        }
+      ],
+      "pictures": []
+    },
+    {
+      "slide": 10,
+      "texts": [
+        "THANKS",
+        "."
+      ],
+      "shapes": [
+        {
+          "name": "矩形 3",
+          "placeholder": "",
+          "text": "THANKS"
+        },
+        {
+          "name": "文本框 12",
+          "placeholder": "",
+          "text": "."
+        }
+      ],
+      "pictures": [
+        {
+          "name": "图片 1",
+          "rid": "rId2",
+          "sitePath": "/user-content/ppt-media/image1.png"
+        },
+        {
+          "name": "图片 4",
+          "rid": "rId2",
+          "sitePath": "/user-content/ppt-media/image1.png"
+        },
+        {
+          "name": "图片 6",
+          "rid": "rId3",
+          "sitePath": "/user-content/ppt-media/image2.png"
+        },
+        {
+          "name": "图片 7",
+          "rid": "rId3",
+          "sitePath": "/user-content/ppt-media/image2.png"
+        },
+        {
+          "name": "图片 9",
+          "rid": "rId4",
+          "sitePath": "/user-content/ppt-media/image3.png"
+        },
+        {
+          "name": "图片 10",
+          "rid": "rId5",
+          "sitePath": "/user-content/ppt-media/image4.gif"
+        },
+        {
+          "name": "图片 11",
+          "rid": "rId5",
+          "sitePath": "/user-content/ppt-media/image4.gif"
+        }
+      ]
+    }
+  ],
+  "media": [
+    {
+      "source": "ppt/media/hdphoto1.wdp",
+      "file": "D:\\黄定红\\Documents\\个人作品集\\source\\public\\user-content\\ppt-media\\hdphoto1.wdp",
+      "sitePath": "/user-content/ppt-media/hdphoto1.wdp"
+    },
+    {
+      "source": "ppt/media/hdphoto2.wdp",
+      "file": "D:\\黄定红\\Documents\\个人作品集\\source\\public\\user-content\\ppt-media\\hdphoto2.wdp",
+      "sitePath": "/user-content/ppt-media/hdphoto2.wdp"
+    },
+    {
+      "source": "ppt/media/image1.png",
+      "file": "D:\\黄定红\\Documents\\个人作品集\\source\\public\\user-content\\ppt-media\\image1.png",
+      "sitePath": "/user-content/ppt-media/image1.png"
+    },
+    {
+      "source": "ppt/media/image10.jpeg",
+      "file": "D:\\黄定红\\Documents\\个人作品集\\source\\public\\user-content\\ppt-media\\image10.jpeg",
+      "sitePath": "/user-content/ppt-media/image10.jpeg"
+    },
+    {
+      "source": "ppt/media/image11.jpeg",
+      "file": "D:\\黄定红\\Documents\\个人作品集\\source\\public\\user-content\\ppt-media\\image11.jpeg",
+      "sitePath": "/user-content/ppt-media/image11.jpeg"
+    },
+    {
+      "source": "ppt/media/image12.jpeg",
+      "file": "D:\\黄定红\\Documents\\个人作品集\\source\\public\\user-content\\ppt-media\\image12.jpeg",
+      "sitePath": "/user-content/ppt-media/image12.jpeg"
+    },
+    {
+      "source": "ppt/media/image13.jpeg",
+      "file": "D:\\黄定红\\Documents\\个人作品集\\source\\public\\user-content\\ppt-media\\image13.jpeg",
+      "sitePath": "/user-content/ppt-media/image13.jpeg"
+    },
+    {
+      "source": "ppt/media/image2.png",
+      "file": "D:\\黄定红\\Documents\\个人作品集\\source\\public\\user-content\\ppt-media\\image2.png",
+      "sitePath": "/user-content/ppt-media/image2.png"
+    },
+    {
+      "source": "ppt/media/image3.png",
+      "file": "D:\\黄定红\\Documents\\个人作品集\\source\\public\\user-content\\ppt-media\\image3.png",
+      "sitePath": "/user-content/ppt-media/image3.png"
+    },
+    {
+      "source": "ppt/media/image4.gif",
+      "file": "D:\\黄定红\\Documents\\个人作品集\\source\\public\\user-content\\ppt-media\\image4.gif",
+      "sitePath": "/user-content/ppt-media/image4.gif"
+    },
+    {
+      "source": "ppt/media/image5.jpeg",
+      "file": "D:\\黄定红\\Documents\\个人作品集\\source\\public\\user-content\\ppt-media\\image5.jpeg",
+      "sitePath": "/user-content/ppt-media/image5.jpeg"
+    },
+    {
+      "source": "ppt/media/image6.jpeg",
+      "file": "D:\\黄定红\\Documents\\个人作品集\\source\\public\\user-content\\ppt-media\\image6.jpeg",
+      "sitePath": "/user-content/ppt-media/image6.jpeg"
+    },
+    {
+      "source": "ppt/media/image7.jpeg",
+      "file": "D:\\黄定红\\Documents\\个人作品集\\source\\public\\user-content\\ppt-media\\image7.jpeg",
+      "sitePath": "/user-content/ppt-media/image7.jpeg"
+    },
+    {
+      "source": "ppt/media/image8.jpeg",
+      "file": "D:\\黄定红\\Documents\\个人作品集\\source\\public\\user-content\\ppt-media\\image8.jpeg",
+      "sitePath": "/user-content/ppt-media/image8.jpeg"
+    },
+    {
+      "source": "ppt/media/image9.jpeg",
+      "file": "D:\\黄定红\\Documents\\个人作品集\\source\\public\\user-content\\ppt-media\\image9.jpeg",
+      "sitePath": "/user-content/ppt-media/image9.jpeg"
+    }
+  ]
+}

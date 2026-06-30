@@ -538,3 +538,130 @@
     position: relative;
   }
 }
+
+/* Poster-research content adaptation: keep the recovered choreography, tune only content fit. */
+.promo-header__brand strong,
+.mega-title {
+  word-break: keep-all;
+}
+
+.intro-section__title {
+  font-size: clamp(8rem, 20vw, 22rem);
+  transform: scaleX(1.35);
+}
+
+.how-section__play {
+  font-size: 2rem;
+}
+
+.testimonials-section__nav {
+  flex-wrap: wrap;
+  max-width: 480px;
+}
+
+.testimonials-section__nav button {
+  border: 1px solid rgba(255, 255, 255, 0.55);
+  border-radius: 999px;
+  padding: 8px 12px;
+}
+
+.flip-card__face p {
+  font-size: clamp(1.4rem, 2.2vw, 2.5rem);
+  line-height: 1;
+  margin: 0;
+}
+
+.poster-card {
+  aspect-ratio: 3 / 4;
+  flex-basis: 240px;
+}
+
+.image-trail-lite img {
+  background: rgba(255, 255, 255, 0.35);
+  object-fit: contain;
+}
+
+@media (max-width: 900px) {
+  .intro-section__title {
+    transform: scaleX(1);
+  }
+
+  .intro-section__ribbon {
+    inset: 260px 10px 80px 10px;
+  }
+
+  .card-product-section__webgl {
+    top: 250px;
+  }
+}
+
+@media (max-width: 720px) {
+  .text-block {
+    font-size: clamp(1.35rem, 6vw, 2rem);
+    line-height: 1.02;
+  }
+
+  .promo-header {
+    gap: 14px;
+    padding: 10px 12px;
+  }
+
+  .promo-header__actions {
+    gap: 16px;
+  }
+
+  .fixed-join {
+    bottom: 12px;
+    font-size: 0.9rem;
+    height: 48px;
+    padding: 0 10px;
+    right: 12px;
+    width: 96px;
+  }
+
+  .cookie-banner {
+    bottom: 12px;
+    font-size: 0.72rem;
+    left: 12px;
+    max-width: calc(100vw - 124px);
+    transform: none;
+  }
+
+  .intro-section__title {
+    font-size: clamp(6.2rem, 28vw, 8rem);
+  }
+
+  .how-section__copy,
+  .join-section__right {
+    gap: 42px;
+  }
+
+  .centralize-section__cards {
+    grid-template-columns: 1fr;
+    margin-top: 48px;
+  }
+
+  .flip-card {
+    grid-column: auto;
+  }
+
+  .card-product-section__copy,
+  .connectory-section__copy,
+  .audience-section__top {
+    gap: 28px;
+  }
+
+  .poster-card {
+    flex-basis: 164px;
+  }
+
+  .member-card span,
+  .member-card em {
+    font-size: 0.8rem;
+  }
+
+  .footer {
+    gap: 16px;
+    padding-top: 14px;
+  }
+}

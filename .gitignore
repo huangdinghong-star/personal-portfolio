@@ -5,3 +5,5 @@ node_modules/
 recovered/server.pid
 recovered/source-server.pid
 dist-source/
+
+.vite-source.pid

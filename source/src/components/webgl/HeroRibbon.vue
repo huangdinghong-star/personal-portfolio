@@ -1,11 +1,17 @@
-<template>
+﻿<template>
   <div ref="el" class="webgl webgl--hero"></div>
 </template>
 
 <script setup>
 import { useThreeCanvas } from "./useThreeCanvas";
 
-const cards = [9, 5, 4, 3, 2].map((index) => `/_ipx/v_1781268325088&w_1050&f_avif/images/landing/1.intro/webgl/Card-${index}.png`);
+const cards = [
+  "/user-content/ppt-media/image5.jpeg",
+  "/user-content/ppt-media/image8.jpeg",
+  "/user-content/ppt-media/image11.jpeg",
+  "/user-content/ppt-media/image12.jpeg",
+  "/user-content/ppt-media/image13.jpeg",
+];
 
 const el = useThreeCanvas(({ THREE, scene, camera }) => {
   camera.position.set(0, -2, 54);
@@ -27,7 +33,7 @@ const el = useThreeCanvas(({ THREE, scene, camera }) => {
   const meshes = cards.map((src, index) => {
     const texture = loader.load(src);
     texture.colorSpace = THREE.SRGBColorSpace;
-    const geometry = new THREE.PlaneGeometry(5.2, 7.3, 12, 1);
+    const geometry = new THREE.PlaneGeometry(4.3, 6.1, 12, 1);
     const material = new THREE.MeshBasicMaterial({ map: texture, side: THREE.DoubleSide });
     const mesh = new THREE.Mesh(geometry, material);
     const [x, y, z, rz, ry] = layout[index];

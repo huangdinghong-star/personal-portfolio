@@ -1,19 +1,19 @@
-<template>
+﻿<template>
   <header class="promo-header">
-    <a class="promo-header__brand" href="/">
-      <strong>FOLLOW.ART</strong>
-      <span>One Practice. One Card</span>
+    <a class="promo-header__brand" href="#about">
+      <strong>黄定红</strong>
+      <span>Poster Research Portfolio</span>
     </a>
     <nav class="promo-header__nav" aria-label="Primary navigation">
-      <a href="#about">About</a>
-      <a href="#product">Our Product</a>
-      <a href="#community">Community Board</a>
-      <a href="#pricing">Pricing</a>
-      <a href="#faq">FAQ</a>
+      <a href="#about">作品集</a>
+      <a href="#info">基本信息</a>
+      <a href="#catalog">目录</a>
+      <a href="#product">海报样本</a>
+      <a href="#community">案例墙</a>
     </nav>
     <div class="promo-header__actions">
-      <a href="/login">Login</a>
-      <a href="/signup">Join</a>
+      <a href="#connectory">版式</a>
+      <a href="#thanks">Thanks</a>
     </div>
   </header>
 </template>

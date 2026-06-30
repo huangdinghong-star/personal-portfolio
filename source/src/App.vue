@@ -1,5 +1,6 @@
 <template>
   <main class="app-shell">
+    <MotionOrchestrator />
     <PromoHeader />
     <LandingIntro />
     <LandingHowItWorks />
@@ -16,6 +17,7 @@
 
 <script setup>
 import PromoHeader from "./components/layout/PromoHeader.vue";
+import MotionOrchestrator from "./components/fx/MotionOrchestrator.vue";
 import FixedJoinButton from "./components/layout/FixedJoinButton.vue";
 import CookieBanner from "./components/layout/CookieBanner.vue";
 import LandingIntro from "./components/landing/LandingIntro.vue";

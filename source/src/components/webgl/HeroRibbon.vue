@@ -45,11 +45,16 @@ const el = useThreeCanvas(({ THREE, scene, camera }) => {
   });
 
   return {
-    update(time) {
+    update(time, pointer) {
+      const scroll = Math.min(1, window.scrollY / Math.max(1, window.innerHeight));
+      group.rotation.y += (pointer.x * 0.1 - group.rotation.y) * 0.045;
+      group.rotation.x += (-0.2 + pointer.y * 0.06 - group.rotation.x) * 0.045;
+      group.position.y += (-2.8 - scroll * 2.2 - group.position.y) * 0.04;
       meshes.forEach((item, index) => {
         const [x, y, z, rz, ry] = item.base;
-        item.mesh.position.set(x + Math.sin(time * 0.45 + index) * 0.2, y + Math.sin(time * 0.7 + index) * 0.18, z);
-        item.mesh.rotation.y = ry + Math.sin(time * 0.45 + index) * 0.05;
+        const drift = scroll * (index - 2) * 0.35;
+        item.mesh.position.set(x + drift + Math.sin(time * 0.45 + index) * 0.2, y + Math.sin(time * 0.7 + index) * 0.18, z);
+        item.mesh.rotation.y = ry + Math.sin(time * 0.45 + index) * 0.05 + pointer.x * 0.04;
         item.mesh.rotation.z = rz + Math.sin(time * 0.35 + index) * 0.02;
         item.mesh.renderOrder = index;
       });

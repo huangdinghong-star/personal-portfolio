@@ -1,0 +1,27 @@
+[
+  {
+    "status": 307,
+    "type": "",
+    "url": "https://follow.art/"
+  },
+  {
+    "status": 403,
+    "type": "text/html; charset=UTF-8",
+    "url": "https://follow.art/"
+  },
+  {
+    "status": 200,
+    "type": "application/javascript; charset=UTF-8",
+    "url": "https://follow.art/cdn-cgi/challenge-platform/h/b/orchestrate/chl_page/v1?ray=a139ade3bf3f173e"
+  },
+  {
+    "status": 200,
+    "type": "text/plain; charset=UTF-8",
+    "url": "https://follow.art/cdn-cgi/challenge-platform/h/b/flow/ov1/279953491:1782781818:wh1DMa1ak9OGIccvYMvKsG6qkdRyS5xr7XjLXUmJYtE/a139ade3bf3f173e/D60hbyMo4pDNdlEJCqZQuSt0keKjzGQxJdfTSCvGGII-1782785895-1.2.1.1-xHX65Idul_UaSaX6eVI1_zvTZCqBdH89ej_DI6jXmS6VW4Rat6Gi37Bt_HcQziR8"
+  },
+  {
+    "status": 200,
+    "type": "text/javascript",
+    "url": "blob:https://follow.art/451c7d84-874d-421e-9632-daf0ce26c4cc"
+  }
+]

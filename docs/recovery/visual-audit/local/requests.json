@@ -1,0 +1,567 @@
+[
+  {
+    "status": 200,
+    "type": "text/html; charset=utf-8",
+    "url": "http://localhost:4173/"
+  },
+  {
+    "status": 200,
+    "type": "text/css; charset=utf-8",
+    "url": "http://localhost:4173/_nuxt/entry.BUfPVmOn.css"
+  },
+  {
+    "status": 200,
+    "type": "text/css; charset=utf-8",
+    "url": "http://localhost:4173/_nuxt/Section.BXAnxeLm.css"
+  },
+  {
+    "status": 200,
+    "type": "text/css; charset=utf-8",
+    "url": "http://localhost:4173/_nuxt/TextUnderlineAnimation.DJa__wPY.css"
+  },
+  {
+    "status": 200,
+    "type": "text/css; charset=utf-8",
+    "url": "http://localhost:4173/_nuxt/LoadingScreen.D1DMT0FK.css"
+  },
+  {
+    "status": 200,
+    "type": "text/css; charset=utf-8",
+    "url": "http://localhost:4173/_nuxt/Landing10JoinUs.03rU54Zc.css"
+  },
+  {
+    "status": 200,
+    "type": "application/json; charset=utf-8",
+    "url": "http://localhost:4173/_payload.json?62b964ac-45ad-42ca-b8e1-85268cb61b00"
+  },
+  {
+    "status": 200,
+    "type": "text/css; charset=utf-8",
+    "url": "http://localhost:4173/_nuxt/Group.D2cj58Ts.css"
+  },
+  {
+    "status": 200,
+    "type": "image/svg+xml",
+    "url": "http://localhost:4173/_ipx/v_1781268325088/images/landing/common/line.svg"
+  },
+  {
+    "status": 200,
+    "type": "image/svg+xml",
+    "url": "http://localhost:4173/_ipx/v_1781268325088/images/landing/common/star.svg"
+  },
+  {
+    "status": 200,
+    "type": "image/svg+xml",
+    "url": "http://localhost:4173/_ipx/v_1781268325088/images/landing/common/vortex.svg"
+  },
+  {
+    "status": 200,
+    "type": "image/svg+xml",
+    "url": "http://localhost:4173/_ipx/v_1781268325088/images/landing/common/emoji-smile.svg"
+  },
+  {
+    "status": 200,
+    "type": "image/svg+xml",
+    "url": "http://localhost:4173/_ipx/v_1781268325088/images/landing/common/flower.svg"
+  },
+  {
+    "status": 200,
+    "type": "image/svg+xml",
+    "url": "http://localhost:4173/_ipx/v_1781268325088/images/landing/common/loop-arrows.svg"
+  },
+  {
+    "status": 200,
+    "type": "image/svg+xml",
+    "url": "http://localhost:4173/_ipx/v_1781268325088/images/common/media-play.svg"
+  },
+  {
+    "status": 200,
+    "type": "image/svg+xml",
+    "url": "http://localhost:4173/_ipx/v_1781268325088/images/landing/common/helix-decoration.svg"
+  },
+  {
+    "status": 200,
+    "type": "image/svg+xml",
+    "url": "http://localhost:4173/_ipx/v_1781268325088/images/landing/9.testimonials/speech-balloon.svg"
+  },
+  {
+    "status": 200,
+    "type": "image/svg+xml",
+    "url": "http://localhost:4173/_ipx/v_1781268325088&s_52x55/images/landing/common/star.svg"
+  },
+  {
+    "status": 200,
+    "type": "image/svg+xml",
+    "url": "http://localhost:4173/_ipx/v_1781268325088&s_398x440/images/landing/4.follow-art/cross.svg"
+  },
+  {
+    "status": 200,
+    "type": "image/svg+xml",
+    "url": "http://localhost:4173/_ipx/v_1781268325088/images/landing/common/the.svg"
+  },
+  {
+    "status": 200,
+    "type": "image/svg+xml",
+    "url": "http://localhost:4173/_ipx/v_1781268325088/images/landing/common/promo-arrow.svg"
+  },
+  {
+    "status": 200,
+    "type": "image/svg+xml",
+    "url": "http://localhost:4173/_ipx/v_1781268325088/images/common/usd-currency.svg"
+  },
+  {
+    "status": 200,
+    "type": "image/jpeg",
+    "url": "http://localhost:4173/_ipx/v_1781268325088&f_avif&s_1280x1280/images/landing/team/person-1.jpg"
+  },
+  {
+    "status": 200,
+    "type": "image/jpeg",
+    "url": "http://localhost:4173/_ipx/v_1781268325088&f_avif&s_1280x1280/images/landing/team/person-2.jpg"
+  },
+  {
+    "status": 200,
+    "type": "image/jpeg",
+    "url": "http://localhost:4173/_ipx/v_1781268325088&f_avif&s_1280x1280/images/landing/team/person-3.jpg"
+  },
+  {
+    "status": 200,
+    "type": "image/jpeg",
+    "url": "http://localhost:4173/_ipx/v_1781268325088&f_avif&s_1280x1280/images/landing/team/person-4.jpg"
+  },
+  {
+    "status": 200,
+    "type": "image/jpeg",
+    "url": "http://localhost:4173/_ipx/v_1781268325088&f_avif&s_1280x1280/images/landing/team/person-5.jpg"
+  },
+  {
+    "status": 200,
+    "type": "image/jpeg",
+    "url": "http://localhost:4173/_ipx/v_1781268325088&f_avif&s_1280x1280/images/landing/team/person-6.jpg"
+  },
+  {
+    "status": 200,
+    "type": "image/jpeg",
+    "url": "http://localhost:4173/_ipx/v_1781268325088&f_avif&s_1280x1280/images/landing/team/person-7.jpg"
+  },
+  {
+    "status": 200,
+    "type": "image/jpeg",
+    "url": "http://localhost:4173/_ipx/v_1781268325088&f_avif&s_1280x1280/images/landing/team/person-8.jpg"
+  },
+  {
+    "status": 200,
+    "type": "image/jpeg",
+    "url": "http://localhost:4173/_ipx/v_1781268325088&f_avif&s_1280x1280/images/landing/team/person-9.jpg"
+  },
+  {
+    "status": 200,
+    "type": "image/jpeg",
+    "url": "http://localhost:4173/_ipx/v_1781268325088&f_avif&s_1280x1280/images/landing/team/person-10.jpg"
+  },
+  {
+    "status": 200,
+    "type": "image/svg+xml",
+    "url": "http://localhost:4173/_ipx/v_1781268325088/images/landing/10.join-us/us-word.svg"
+  },
+  {
+    "status": 200,
+    "type": "image/png",
+    "url": "http://localhost:4173/_ipx/v_1781268325088&f_avif&s_1280x1280/images/landing/10.join-us/trail-16.png"
+  },
+  {
+    "status": 200,
+    "type": "image/png",
+    "url": "http://localhost:4173/_ipx/v_1781268325088&f_avif&s_1280x1280/images/landing/10.join-us/trail-18.png"
+  },
+  {
+    "status": 200,
+    "type": "image/png",
+    "url": "http://localhost:4173/_ipx/v_1781268325088&f_avif&s_1280x1280/images/landing/10.join-us/trail-14.png"
+  },
+  {
+    "status": 200,
+    "type": "image/png",
+    "url": "http://localhost:4173/_ipx/v_1781268325088&f_avif&s_1280x1280/images/landing/10.join-us/trail-1.png"
+  },
+  {
+    "status": 200,
+    "type": "image/png",
+    "url": "http://localhost:4173/_ipx/v_1781268325088&f_avif&s_1280x1280/images/landing/10.join-us/trail-2.png"
+  },
+  {
+    "status": 200,
+    "type": "image/png",
+    "url": "http://localhost:4173/_ipx/v_1781268325088&f_avif&s_1280x1280/images/landing/10.join-us/trail-3.png"
+  },
+  {
+    "status": 200,
+    "type": "image/png",
+    "url": "http://localhost:4173/_ipx/v_1781268325088&f_avif&s_1280x1280/images/landing/10.join-us/trail-4.png"
+  },
+  {
+    "status": 200,
+    "type": "image/png",
+    "url": "http://localhost:4173/_ipx/v_1781268325088&f_avif&s_1280x1280/images/landing/10.join-us/trail-5.png"
+  },
+  {
+    "status": 200,
+    "type": "image/png",
+    "url": "http://localhost:4173/_ipx/v_1781268325088&f_avif&s_1280x1280/images/landing/10.join-us/trail-6.png"
+  },
+  {
+    "status": 200,
+    "type": "image/png",
+    "url": "http://localhost:4173/_ipx/v_1781268325088&f_avif&s_1280x1280/images/landing/10.join-us/trail-7.png"
+  },
+  {
+    "status": 200,
+    "type": "image/png",
+    "url": "http://localhost:4173/_ipx/v_1781268325088&f_avif&s_1280x1280/images/landing/10.join-us/trail-8.png"
+  },
+  {
+    "status": 200,
+    "type": "image/png",
+    "url": "http://localhost:4173/_ipx/v_1781268325088&f_avif&s_1280x1280/images/landing/10.join-us/trail-9.png"
+  },
+  {
+    "status": 200,
+    "type": "image/png",
+    "url": "http://localhost:4173/_ipx/v_1781268325088&f_avif&s_1280x1280/images/landing/10.join-us/trail-10.png"
+  },
+  {
+    "status": 200,
+    "type": "image/png",
+    "url": "http://localhost:4173/_ipx/v_1781268325088&f_avif&s_1280x1280/images/landing/10.join-us/trail-11.png"
+  },
+  {
+    "status": 200,
+    "type": "image/png",
+    "url": "http://localhost:4173/_ipx/v_1781268325088&f_avif&s_1280x1280/images/landing/10.join-us/trail-12.png"
+  },
+  {
+    "status": 200,
+    "type": "image/png",
+    "url": "http://localhost:4173/_ipx/v_1781268325088&f_avif&s_1280x1280/images/landing/10.join-us/trail-13.png"
+  },
+  {
+    "status": 200,
+    "type": "image/png",
+    "url": "http://localhost:4173/_ipx/v_1781268325088&f_avif&s_1280x1280/images/landing/10.join-us/trail-15.png"
+  },
+  {
+    "status": 200,
+    "type": "image/png",
+    "url": "http://localhost:4173/_ipx/v_1781268325088&f_avif&s_1280x1280/images/landing/10.join-us/trail-17.png"
+  },
+  {
+    "status": 200,
+    "type": "text/javascript; charset=utf-8",
+    "url": "http://localhost:4173/_nuxt/G4OkTT1C.js"
+  },
+  {
+    "status": 200,
+    "type": "text/javascript; charset=utf-8",
+    "url": "http://localhost:4173/_nuxt/B2JfFcGi.js"
+  },
+  {
+    "status": 200,
+    "type": "text/javascript; charset=utf-8",
+    "url": "http://localhost:4173/_nuxt/DP0KKhAu.js"
+  },
+  {
+    "status": 200,
+    "type": "text/javascript; charset=utf-8",
+    "url": "http://localhost:4173/_nuxt/CZViUPrJ.js"
+  },
+  {
+    "status": 200,
+    "type": "text/javascript; charset=utf-8",
+    "url": "http://localhost:4173/_nuxt/nUrlnxSK.js"
+  },
+  {
+    "status": 200,
+    "type": "text/javascript; charset=utf-8",
+    "url": "http://localhost:4173/_nuxt/BWaabZGi.js"
+  },
+  {
+    "status": 200,
+    "type": "text/javascript; charset=utf-8",
+    "url": "http://localhost:4173/_nuxt/DMmca8ye.js"
+  },
+  {
+    "status": 200,
+    "type": "text/javascript; charset=utf-8",
+    "url": "http://localhost:4173/_nuxt/DXElCs-M.js"
+  },
+  {
+    "status": 200,
+    "type": "text/javascript; charset=utf-8",
+    "url": "http://localhost:4173/_nuxt/DDyy-86R.js"
+  },
+  {
+    "status": 200,
+    "type": "text/javascript; charset=utf-8",
+    "url": "http://localhost:4173/_nuxt/BaXkU1H-.js"
+  },
+  {
+    "status": 200,
+    "type": "text/javascript; charset=utf-8",
+    "url": "http://localhost:4173/_nuxt/Dnio67oX.js"
+  },
+  {
+    "status": 200,
+    "type": "text/javascript; charset=utf-8",
+    "url": "http://localhost:4173/_nuxt/xAAeZd5K.js"
+  },
+  {
+    "status": 200,
+    "type": "text/javascript; charset=utf-8",
+    "url": "http://localhost:4173/_nuxt/D3quDe9M.js"
+  },
+  {
+    "status": 200,
+    "type": "text/javascript; charset=utf-8",
+    "url": "http://localhost:4173/_nuxt/CdUWBbmv.js"
+  },
+  {
+    "status": 200,
+    "type": "text/javascript; charset=utf-8",
+    "url": "http://localhost:4173/_nuxt/Dytk-M_6.js"
+  },
+  {
+    "status": 200,
+    "type": "text/javascript; charset=utf-8",
+    "url": "http://localhost:4173/_nuxt/Nuq5qwIZ.js"
+  },
+  {
+    "status": 200,
+    "type": "text/javascript; charset=utf-8",
+    "url": "http://localhost:4173/_nuxt/DDeLs8Pd.js"
+  },
+  {
+    "status": 200,
+    "type": "text/javascript; charset=utf-8",
+    "url": "http://localhost:4173/_nuxt/DJ9DjCKf.js"
+  },
+  {
+    "status": 200,
+    "type": "font/otf",
+    "url": "http://localhost:4173/fonts/HeadingNow-73Book.otf"
+  },
+  {
+    "status": 200,
+    "type": "font/otf",
+    "url": "http://localhost:4173/fonts/Hardbop-Bold.otf"
+  },
+  {
+    "status": 200,
+    "type": "text/css; charset=utf-8",
+    "url": "http://localhost:4173/_nuxt/index.nAuFQWrJ.css"
+  },
+  {
+    "status": 200,
+    "type": "image/png",
+    "url": "http://localhost:4173/manifest/favicon-96x96.png"
+  },
+  {
+    "status": 200,
+    "type": "text/css; charset=utf-8",
+    "url": "http://localhost:4173/_nuxt/Landing1IntroWebGl.BOCMvKyh.css"
+  },
+  {
+    "status": 200,
+    "type": "text/css; charset=utf-8",
+    "url": "http://localhost:4173/_nuxt/Landing2GetSeenWebGl.RmO3LY2-.css"
+  },
+  {
+    "status": 200,
+    "type": "text/javascript; charset=utf-8",
+    "url": "http://localhost:4173/_nuxt/DiPUQiqe.js"
+  },
+  {
+    "status": 200,
+    "type": "image/svg+xml",
+    "url": "http://localhost:4173/_nuxt/icons.Nw0-T41p.svg"
+  },
+  {
+    "status": 200,
+    "type": "image/svg+xml",
+    "url": "http://localhost:4173/_nuxt/icons.Nw0-T41p.svg"
+  },
+  {
+    "status": 200,
+    "type": "text/css; charset=utf-8",
+    "url": "http://localhost:4173/_nuxt/Landing9TestimonialsWebGl.RzTllNCW.css"
+  },
+  {
+    "status": 200,
+    "type": "text/css; charset=utf-8",
+    "url": "http://localhost:4173/_nuxt/Landing5NexusWebGl.DUcfhe4o.css"
+  },
+  {
+    "status": 200,
+    "type": "text/css; charset=utf-8",
+    "url": "http://localhost:4173/_nuxt/Landing7ConnectoryWebGl.Bm0q7C44.css"
+  },
+  {
+    "status": 200,
+    "type": "image/png",
+    "url": "http://localhost:4173/_ipx/v_1781268325088&w_1050&f_avif/images/landing/1.intro/webgl/Card-1.png"
+  },
+  {
+    "status": 200,
+    "type": "image/png",
+    "url": "http://localhost:4173/_ipx/v_1781268325088&w_1050&f_avif/images/landing/1.intro/webgl/Card-2.png"
+  },
+  {
+    "status": 200,
+    "type": "image/png",
+    "url": "http://localhost:4173/_ipx/v_1781268325088&w_1050&f_avif/images/landing/1.intro/webgl/Card-3.png"
+  },
+  {
+    "status": 200,
+    "type": "image/png",
+    "url": "http://localhost:4173/_ipx/v_1781268325088&w_1050&f_avif/images/landing/1.intro/webgl/Card-4.png"
+  },
+  {
+    "status": 200,
+    "type": "image/png",
+    "url": "http://localhost:4173/_ipx/v_1781268325088&w_1050&f_avif/images/landing/1.intro/webgl/Card-5.png"
+  },
+  {
+    "status": 200,
+    "type": "image/png",
+    "url": "http://localhost:4173/_ipx/v_1781268325088&w_1050&f_avif/images/landing/1.intro/webgl/Card-6.png"
+  },
+  {
+    "status": 200,
+    "type": "image/png",
+    "url": "http://localhost:4173/_ipx/v_1781268325088&w_1050&f_avif/images/landing/1.intro/webgl/Card-7.png"
+  },
+  {
+    "status": 200,
+    "type": "image/png",
+    "url": "http://localhost:4173/_ipx/v_1781268325088&w_1050&f_avif/images/landing/1.intro/webgl/Card-8.png"
+  },
+  {
+    "status": 200,
+    "type": "image/png",
+    "url": "http://localhost:4173/_ipx/v_1781268325088&w_1050&f_avif/images/landing/1.intro/webgl/Card-9.png"
+  },
+  {
+    "status": 200,
+    "type": "image/png",
+    "url": "http://localhost:4173/images/landing/2.get-seen/image.png"
+  },
+  {
+    "status": 200,
+    "type": "text/javascript; charset=utf-8",
+    "url": "http://localhost:4173/_nuxt/DkXlJO7O.js"
+  },
+  {
+    "status": 200,
+    "type": "text/javascript; charset=utf-8",
+    "url": "http://localhost:4173/_nuxt/Wemf4Psx.js"
+  },
+  {
+    "status": 200,
+    "type": "text/javascript; charset=utf-8",
+    "url": "http://localhost:4173/_nuxt/DUxOTfN7.js"
+  },
+  {
+    "status": 200,
+    "type": "text/javascript; charset=utf-8",
+    "url": "http://localhost:4173/_nuxt/CRzV2p0b.js"
+  },
+  {
+    "status": 200,
+    "type": "text/javascript; charset=utf-8",
+    "url": "http://localhost:4173/_nuxt/C6puAR5C.js"
+  },
+  {
+    "status": 200,
+    "type": "text/javascript; charset=utf-8",
+    "url": "http://localhost:4173/_nuxt/D9e1apFB.js"
+  },
+  {
+    "status": 200,
+    "type": "text/javascript; charset=utf-8",
+    "url": "http://localhost:4173/_nuxt/qquLCMVA.js"
+  },
+  {
+    "status": 200,
+    "type": "text/javascript; charset=utf-8",
+    "url": "http://localhost:4173/_nuxt/C4ipafMf.js"
+  },
+  {
+    "status": 200,
+    "type": "text/javascript; charset=utf-8",
+    "url": "http://localhost:4173/_nuxt/si6jlswl.js"
+  },
+  {
+    "status": 200,
+    "type": "image/svg+xml",
+    "url": "http://localhost:4173/_nuxt/icons.Nw0-T41p.svg"
+  },
+  {
+    "status": 200,
+    "type": "image/png",
+    "url": "http://localhost:4173/_ipx/v_1781268325088&w_2920&f_avif/images/landing/9.testimonials/Review-2.png"
+  },
+  {
+    "status": 200,
+    "type": "image/png",
+    "url": "http://localhost:4173/_ipx/v_1781268325088&w_2920&f_avif/images/landing/9.testimonials/Review-1.png"
+  },
+  {
+    "status": 200,
+    "type": "image/png",
+    "url": "http://localhost:4173/_ipx/v_1781268325088&w_2920&f_avif/images/landing/9.testimonials/Review-3.png"
+  },
+  {
+    "status": 200,
+    "type": "image/png",
+    "url": "http://localhost:4173/_ipx/v_1781268325088&w_2920&f_avif/images/landing/9.testimonials/Review-4.png"
+  },
+  {
+    "status": 200,
+    "type": "image/png",
+    "url": "http://localhost:4173/_ipx/v_1781268325088&w_2920&f_avif/images/landing/9.testimonials/Review-5.png"
+  },
+  {
+    "status": 200,
+    "type": "image/png",
+    "url": "http://localhost:4173/_ipx/v_1781268325088&w_2920&f_avif/images/landing/9.testimonials/Review-6.png"
+  },
+  {
+    "status": 200,
+    "type": "image/png",
+    "url": "http://localhost:4173/_ipx/v_1781268325088&w_2920&f_avif/images/landing/9.testimonials/Review-7.png"
+  },
+  {
+    "status": 200,
+    "type": "image/png",
+    "url": "http://localhost:4173/_ipx/v_1781268325088&w_2920&f_avif/images/landing/9.testimonials/Review-8.png"
+  },
+  {
+    "status": 200,
+    "type": "image/png",
+    "url": "http://localhost:4173/_ipx/v_1781268325088&w_1170&f_avif/images/landing/3.nexus/card-1.png"
+  },
+  {
+    "status": 200,
+    "type": "image/png",
+    "url": "http://localhost:4173/_ipx/v_1781268325088&w_1170&f_avif/images/landing/3.nexus/card-2.png"
+  },
+  {
+    "status": 200,
+    "type": "image/png",
+    "url": "http://localhost:4173/_ipx/v_1781268325088&w_2920&f_avif/images/landing/7.connectory/image.png"
+  },
+  {
+    "status": 200,
+    "type": "image/svg+xml",
+    "url": "http://localhost:4173/_nuxt/icons.Nw0-T41p.svg"
+  }
+]

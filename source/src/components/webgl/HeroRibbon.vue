@@ -6,34 +6,87 @@
 import { useThreeCanvas } from "./useThreeCanvas";
 
 const cards = [
-  "/user-content/ppt-media/image5.jpeg",
-  "/user-content/ppt-media/image8.jpeg",
-  "/user-content/ppt-media/image11.jpeg",
-  "/user-content/ppt-media/image12.jpeg",
-  "/user-content/ppt-media/image13.jpeg",
+  { title: "Poster", subtitle: "Advertising Design", image: "/user-content/ppt-media/image5.jpeg", accent: "#e9442f" },
+  { title: "SANFU", subtitle: "Life Proposal", image: "/user-content/ppt-media/image8.jpeg", accent: "#ff6a32" },
+  { title: "Peony", subtitle: "Typography Study", image: "/user-content/ppt-media/image11.jpeg", accent: "#f7e2d7" },
+  { title: "Layout", subtitle: "Card System", image: "/user-content/ppt-media/image12.jpeg", accent: "#d42121" },
+  { title: "Almond", subtitle: "Package Poster", image: "/user-content/ppt-media/image13.jpeg", accent: "#f5c13b" },
 ];
 
+const makeCardTexture = (THREE, item) => {
+  const canvas = document.createElement("canvas");
+  canvas.width = 720;
+  canvas.height = 1040;
+  const ctx = canvas.getContext("2d");
+
+  const drawBase = () => {
+    ctx.fillStyle = "#050505";
+    ctx.fillRect(0, 0, canvas.width, canvas.height);
+    ctx.strokeStyle = "rgba(255,255,255,.18)";
+    ctx.lineWidth = 2;
+    ctx.strokeRect(34, 34, canvas.width - 68, canvas.height - 68);
+
+    ctx.fillStyle = "#fff";
+    ctx.font = "700 68px Arial Narrow, Impact, sans-serif";
+    ctx.fillText(item.title, 58, 116);
+    ctx.font = "500 34px Arial Narrow, sans-serif";
+    ctx.fillText(item.subtitle, 58, 165);
+
+    ctx.fillStyle = item.accent;
+    ctx.fillRect(414, 670, 178, 178);
+    ctx.fillStyle = "#fff";
+    ctx.font = "700 30px Arial Narrow, sans-serif";
+    ctx.fillText("PPT", 454, 760);
+
+    ctx.fillStyle = "#fff";
+    ctx.fillRect(58, 875, 210, 26);
+    ctx.fillStyle = "#111";
+    ctx.font = "700 18px Arial Narrow, sans-serif";
+    ctx.fillText("HUANG DINGHONG", 72, 894);
+  };
+
+  drawBase();
+  const texture = new THREE.CanvasTexture(canvas);
+  texture.colorSpace = THREE.SRGBColorSpace;
+
+  const image = new Image();
+  image.crossOrigin = "anonymous";
+  image.onload = () => {
+    drawBase();
+    ctx.save();
+    ctx.beginPath();
+    ctx.rect(58, 235, 386, 555);
+    ctx.clip();
+    const scale = Math.max(386 / image.width, 555 / image.height);
+    const width = image.width * scale;
+    const height = image.height * scale;
+    ctx.drawImage(image, 58 + (386 - width) / 2, 235 + (555 - height) / 2, width, height);
+    ctx.restore();
+    texture.needsUpdate = true;
+  };
+  image.src = item.image;
+  return texture;
+};
+
 const el = useThreeCanvas(({ THREE, scene, camera }) => {
-  camera.position.set(0, -2, 54);
-  camera.rotation.x = -0.12;
+  camera.position.set(0, -3, 48);
+  camera.rotation.x = -0.1;
   const group = new THREE.Group();
-  group.rotation.z = -0.28;
-  group.rotation.x = -0.2;
-  group.position.set(0, -2.8, 0);
+  group.rotation.z = -0.34;
+  group.rotation.x = -0.18;
+  group.position.set(2.6, -3.1, 0);
   scene.add(group);
 
-  const loader = new THREE.TextureLoader();
   const layout = [
-    [-10.5, -1.2, -3.5, -0.58, 0.72],
-    [-4.8, -0.4, 0, -0.38, 0.32],
-    [1.4, 0.2, 0.8, -0.22, -0.08],
-    [7.2, 0.4, -0.6, -0.08, -0.46],
-    [13.2, -0.2, -3.5, 0.12, -0.82],
+    [-10.8, -0.65, -4.2, -0.68, 0.86],
+    [-5.2, -0.08, -0.6, -0.48, 0.48],
+    [0.7, 0.34, 1.1, -0.28, 0.08],
+    [6.6, 0.22, -0.4, -0.1, -0.34],
+    [12.4, -0.45, -3.5, 0.08, -0.74],
   ];
-  const meshes = cards.map((src, index) => {
-    const texture = loader.load(src);
-    texture.colorSpace = THREE.SRGBColorSpace;
-    const geometry = new THREE.PlaneGeometry(4.3, 6.1, 12, 1);
+  const meshes = cards.map((item, index) => {
+    const texture = makeCardTexture(THREE, item);
+    const geometry = new THREE.PlaneGeometry(5.8, 8.32, 16, 2);
     const material = new THREE.MeshBasicMaterial({ map: texture, side: THREE.DoubleSide });
     const mesh = new THREE.Mesh(geometry, material);
     const [x, y, z, rz, ry] = layout[index];
@@ -47,15 +100,17 @@ const el = useThreeCanvas(({ THREE, scene, camera }) => {
   return {
     update(time, pointer) {
       const scroll = Math.min(1, window.scrollY / Math.max(1, window.innerHeight));
-      group.rotation.y += (pointer.x * 0.1 - group.rotation.y) * 0.045;
-      group.rotation.x += (-0.2 + pointer.y * 0.06 - group.rotation.x) * 0.045;
-      group.position.y += (-2.8 - scroll * 2.2 - group.position.y) * 0.04;
+      group.rotation.y += (pointer.x * 0.16 - group.rotation.y) * 0.045;
+      group.rotation.x += (-0.18 + pointer.y * 0.08 - group.rotation.x) * 0.045;
+      group.position.x += (2.6 + pointer.x * 0.7 - group.position.x) * 0.04;
+      group.position.y += (-3.1 - scroll * 2.2 - group.position.y) * 0.04;
       meshes.forEach((item, index) => {
         const [x, y, z, rz, ry] = item.base;
-        const drift = scroll * (index - 2) * 0.35;
-        item.mesh.position.set(x + drift + Math.sin(time * 0.45 + index) * 0.2, y + Math.sin(time * 0.7 + index) * 0.18, z);
-        item.mesh.rotation.y = ry + Math.sin(time * 0.45 + index) * 0.05 + pointer.x * 0.04;
-        item.mesh.rotation.z = rz + Math.sin(time * 0.35 + index) * 0.02;
+        const loop = Math.sin(time * 0.36 + index * 1.4);
+        const drift = scroll * (index - 2) * 0.52;
+        item.mesh.position.set(x + drift + loop * 0.26, y + Math.sin(time * 0.65 + index) * 0.2, z);
+        item.mesh.rotation.y = ry + loop * 0.08 + pointer.x * 0.06;
+        item.mesh.rotation.z = rz + Math.sin(time * 0.32 + index) * 0.025;
         item.mesh.renderOrder = index;
       });
     },

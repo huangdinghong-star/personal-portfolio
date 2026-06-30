@@ -43,6 +43,12 @@ Maintainable Vue source reconstruction:
 node tools/run-vite.js --config source/vite.config.js --host 127.0.0.1
 ```
 
+On this Windows machine, you can also run:
+
+```bat
+tools\dev-source.cmd
+```
+
 The source dev server runs at:
 
 ```text
@@ -53,6 +59,12 @@ Build the source reconstruction:
 
 ```bash
 node tools/run-vite.js build --config source/vite.config.js
+```
+
+or:
+
+```bat
+tools\build-source.cmd
 ```
 
 ## Rebuild The Static Snapshot

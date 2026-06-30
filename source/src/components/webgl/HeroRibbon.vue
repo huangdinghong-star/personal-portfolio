@@ -35,12 +35,6 @@ const makeCardTexture = (THREE, item) => {
     ctx.font = "500 34px Arial Narrow, sans-serif";
     ctx.fillText(item.subtitle, 58, 165);
 
-    ctx.fillStyle = item.accent;
-    ctx.fillRect(414, 670, 178, 178);
-    ctx.fillStyle = "#fff";
-    ctx.font = "700 30px Arial Narrow, sans-serif";
-    ctx.fillText("PPT", 454, 760);
-
     ctx.fillStyle = "#fff";
     ctx.fillRect(58, 875, 210, 26);
     ctx.fillStyle = "#111";

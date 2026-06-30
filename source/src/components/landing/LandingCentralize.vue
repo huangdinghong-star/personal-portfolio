@@ -1,10 +1,7 @@
 ﻿<template>
   <section class="section centralize-section">
-    <div class="centralize-section__intro">
+    <div class="centralize-section__intro centralize-section__intro--solo">
       <h2 class="mega-title centralize-section__title">研究<br />结构</h2>
-      <p class="text-block">
-        将 PPT 中的全部内容拆分为四个板块：个人信息、广告设计样本、字体设计观察、版式设计参考。
-      </p>
     </div>
     <div class="centralize-section__cards">
       <article v-for="card in cards" :key="card.title" class="flip-card">

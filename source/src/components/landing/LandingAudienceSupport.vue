@@ -1,9 +1,7 @@
 ﻿<template>
   <section id="community" class="section audience-section">
     <div class="audience-section__top">
-      <h2 class="mega-title">案例<br />墙</h2>
-      <p class="text-block">PPT 中的海报与版式素材被整理为横向循环画廊，保持原站的人物卡片滚动动效。</p>
-      <p class="text-block">广告、字体、版式在同一条视觉时间线上连续出现，便于快速浏览整体调研方向。</p>
+      <h2 class="mega-title audience-section__title">案例墙</h2>
     </div>
     <div class="member-loop" aria-label="Poster cases">
       <div v-for="loop in 2" :key="loop" class="member-loop__track">

@@ -1,15 +1,7 @@
 ﻿<template>
-  <section id="thanks" class="section join-section">
+  <section id="thanks" class="section join-section join-section--solo">
     <div class="join-section__left">
-      <h2 class="mega-title">THANK<br />S</h2>
       <ImageTrail />
-    </div>
-    <div class="join-section__right">
-      <p class="text-block">以上内容来自《黄定红2403海报调研》PPT，页面保留原 FOLLOW.ART 的滚动动效与排版节奏。</p>
-      <a class="join-section__cta" href="#about">
-        <span>Back To Top</span>
-        <small>回到作品集开头，重新浏览广告设计、字体设计与版式设计的完整调研路径。</small>
-      </a>
     </div>
     <footer class="footer small-text">
       <div>

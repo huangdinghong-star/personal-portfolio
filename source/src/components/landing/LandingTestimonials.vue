@@ -9,7 +9,6 @@
         <button type="button">P3 版式设计</button>
       </div>
     </div>
-    <p class="text-block testimonials-section__copy">从广告、字体到版式，将调研样本整理为可滚动的视觉作品集。</p>
   </section>
 </template>
 

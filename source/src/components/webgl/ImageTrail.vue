@@ -20,11 +20,11 @@ const images = [
   "/user-content/ppt-media/image13.jpeg",
 ];
 const positions = [
-  ["18vw", "8vh", "-8deg"],
-  ["31vw", "19vh", "11deg"],
-  ["9vw", "31vh", "7deg"],
-  ["25vw", "45vh", "-14deg"],
-  ["38vw", "37vh", "5deg"],
-  ["14vw", "54vh", "18deg"],
+  ["28vw", "6vh", "-8deg"],
+  ["50vw", "8vh", "9deg"],
+  ["14vw", "21vh", "7deg"],
+  ["33vw", "27vh", "-11deg"],
+  ["55vw", "22vh", "5deg"],
+  ["20vw", "44vh", "15deg"],
 ];
 </script>

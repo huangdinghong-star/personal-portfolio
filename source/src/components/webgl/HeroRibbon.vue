@@ -72,22 +72,22 @@ const makeCardTexture = (THREE, item) => {
 };
 
 const el = useThreeCanvas(({ THREE, scene, camera }) => {
-  camera.position.set(0, -1.6, 38);
-  camera.rotation.x = -0.06;
+  camera.position.set(0, -1.15, 31);
+  camera.rotation.x = -0.055;
   const group = new THREE.Group();
-  group.rotation.z = -0.08;
+  group.rotation.z = -0.06;
   group.rotation.x = -0.08;
-  group.position.set(2.4, -2.4, 0);
+  group.position.set(0.55, -2.05, 0);
   scene.add(group);
 
-  const radius = 10.2;
+  const radius = 8.9;
   const meshes = cards.map((item, index) => {
     const texture = makeCardTexture(THREE, item);
-    const geometry = new THREE.PlaneGeometry(4.55, 6.52, 16, 2);
+    const geometry = new THREE.PlaneGeometry(4.75, 6.8, 16, 2);
     const material = new THREE.MeshBasicMaterial({ map: texture, transparent: true, opacity: 1, side: THREE.DoubleSide });
     const mesh = new THREE.Mesh(geometry, material);
     const angle = (index / cards.length) * Math.PI * 2;
-    mesh.position.set(Math.sin(angle) * radius, Math.sin(index * 1.7) * 0.8, Math.cos(angle) * radius);
+    mesh.position.set(Math.sin(angle) * radius, Math.sin(index * 1.7) * 0.72, Math.cos(angle) * radius);
     mesh.rotation.y = angle + Math.PI;
     mesh.rotation.z = Math.sin(index) * 0.08;
     group.add(mesh);
@@ -99,9 +99,9 @@ const el = useThreeCanvas(({ THREE, scene, camera }) => {
       const scroll = Math.min(1, window.scrollY / Math.max(1, window.innerHeight));
       const spin = time * 0.34 + pointer.x * 0.36 + scroll * 0.8;
       group.rotation.x += (-0.08 + pointer.y * 0.08 - group.rotation.x) * 0.045;
-      group.rotation.z += (-0.08 + pointer.x * 0.025 - group.rotation.z) * 0.04;
-      group.position.x += (2.4 + pointer.x * 0.85 - group.position.x) * 0.04;
-      group.position.y += (-2.4 - scroll * 1.8 - group.position.y) * 0.04;
+      group.rotation.z += (-0.06 + pointer.x * 0.025 - group.rotation.z) * 0.04;
+      group.position.x += (0.55 + pointer.x * 0.8 - group.position.x) * 0.04;
+      group.position.y += (-2.05 - scroll * 1.45 - group.position.y) * 0.04;
       meshes.forEach((item, index) => {
         const angle = item.angle + spin;
         const x = Math.sin(angle) * radius;
@@ -110,8 +110,8 @@ const el = useThreeCanvas(({ THREE, scene, camera }) => {
         item.mesh.position.set(x, item.y + Math.sin(time * 0.9 + index) * 0.28, z);
         item.mesh.rotation.y = angle + Math.PI;
         item.mesh.rotation.z = item.rz + Math.sin(time * 0.55 + index) * 0.035;
-        item.mesh.scale.setScalar(0.82 + front * 0.32);
-        item.material.opacity = 0.38 + front * 0.62;
+        item.mesh.scale.setScalar(0.72 + front * 0.42);
+        item.material.opacity = 0.3 + front * 0.7;
         item.mesh.renderOrder = Math.round(front * 100);
       });
     },

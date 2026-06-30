@@ -1,7 +1,7 @@
 ﻿<template>
   <section id="about" class="section intro-section">
     <div class="intro-section__title-wrap">
-      <h1 class="mega-title intro-section__title" aria-label="FOLLOW ART">FOLLOWART</h1>
+      <h1 class="mega-title intro-section__title" aria-label="Portfolio">Portfolio</h1>
       <HeroRibbon class="intro-section__ribbon" />
     </div>
     <p class="intro-section__tagline text-block">

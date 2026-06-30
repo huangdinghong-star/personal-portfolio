@@ -1,0 +1,691 @@
+[
+  {
+    "url": "https://follow.art/",
+    "status": 200,
+    "contentType": "text/html;charset=utf-8",
+    "filename": "resources/index-8eff115b.html"
+  },
+  {
+    "url": "https://follow.art/_nuxt/entry.BUfPVmOn.css",
+    "status": 200,
+    "contentType": "text/css; charset=utf-8",
+    "filename": "resources/entry.BUfPVmOn.css-fec5e373.css"
+  },
+  {
+    "url": "https://follow.art/_nuxt/Section.BXAnxeLm.css",
+    "status": 200,
+    "contentType": "text/css; charset=utf-8",
+    "filename": "resources/Section.BXAnxeLm.css-ea17e5ec.css"
+  },
+  {
+    "url": "https://follow.art/_nuxt/TextUnderlineAnimation.DJa__wPY.css",
+    "status": 200,
+    "contentType": "text/css; charset=utf-8",
+    "filename": "resources/TextUnderlineAnimation.DJa__wPY.css-adacd056.css"
+  },
+  {
+    "url": "https://follow.art/_nuxt/LoadingScreen.D1DMT0FK.css",
+    "status": 200,
+    "contentType": "text/css; charset=utf-8",
+    "filename": "resources/LoadingScreen.D1DMT0FK.css-116cda1a.css"
+  },
+  {
+    "url": "https://follow.art/_nuxt/Group.D2cj58Ts.css",
+    "status": 200,
+    "contentType": "text/css; charset=utf-8",
+    "filename": "resources/Group.D2cj58Ts.css-8710f6e4.css"
+  },
+  {
+    "url": "https://follow.art/_nuxt/Landing10JoinUs.03rU54Zc.css",
+    "status": 200,
+    "contentType": "text/css; charset=utf-8",
+    "filename": "resources/Landing10JoinUs.03rU54Zc.css-e4356436.css"
+  },
+  {
+    "url": "https://follow.art/_nuxt/CdUWBbmv.js",
+    "status": 200,
+    "contentType": "text/javascript; charset=utf-8",
+    "filename": "resources/CdUWBbmv.js-b8f0d415.js"
+  },
+  {
+    "url": "https://follow.art/_nuxt/nUrlnxSK.js",
+    "status": 200,
+    "contentType": "text/javascript; charset=utf-8",
+    "filename": "resources/nUrlnxSK.js-df81276d.js"
+  },
+  {
+    "url": "https://follow.art/_nuxt/DDyy-86R.js",
+    "status": 200,
+    "contentType": "text/javascript; charset=utf-8",
+    "filename": "resources/DDyy-86R.js-080cd1d1.js"
+  },
+  {
+    "url": "https://follow.art/_nuxt/DMmca8ye.js",
+    "status": 200,
+    "contentType": "text/javascript; charset=utf-8",
+    "filename": "resources/DMmca8ye.js-09575c13.js"
+  },
+  {
+    "url": "https://follow.art/_nuxt/B2JfFcGi.js",
+    "status": 200,
+    "contentType": "text/javascript; charset=utf-8",
+    "filename": "resources/B2JfFcGi.js-8b4b7a3c.js"
+  },
+  {
+    "url": "https://follow.art/_nuxt/xAAeZd5K.js",
+    "status": 200,
+    "contentType": "text/javascript; charset=utf-8",
+    "filename": "resources/xAAeZd5K.js-358f3058.js"
+  },
+  {
+    "url": "https://follow.art/_nuxt/Dnio67oX.js",
+    "status": 200,
+    "contentType": "text/javascript; charset=utf-8",
+    "filename": "resources/Dnio67oX.js-f2136a3e.js"
+  },
+  {
+    "url": "https://follow.art/_nuxt/BaXkU1H-.js",
+    "status": 200,
+    "contentType": "text/javascript; charset=utf-8",
+    "filename": "resources/BaXkU1H-.js-836e5bc4.js"
+  },
+  {
+    "url": "https://follow.art/_nuxt/DXElCs-M.js",
+    "status": 200,
+    "contentType": "text/javascript; charset=utf-8",
+    "filename": "resources/DXElCs-M.js-b25d77e2.js"
+  },
+  {
+    "url": "https://follow.art/_nuxt/BWaabZGi.js",
+    "status": 200,
+    "contentType": "text/javascript; charset=utf-8",
+    "filename": "resources/BWaabZGi.js-046f2505.js"
+  },
+  {
+    "url": "https://follow.art/_nuxt/G4OkTT1C.js",
+    "status": 200,
+    "contentType": "text/javascript; charset=utf-8",
+    "filename": "resources/G4OkTT1C.js-37226788.js"
+  },
+  {
+    "url": "https://follow.art/_nuxt/Dytk-M_6.js",
+    "status": 200,
+    "contentType": "text/javascript; charset=utf-8",
+    "filename": "resources/Dytk-M_6.js-d2a3d7a5.js"
+  },
+  {
+    "url": "https://follow.art/_nuxt/CZViUPrJ.js",
+    "status": 200,
+    "contentType": "text/javascript; charset=utf-8",
+    "filename": "resources/CZViUPrJ.js-12dde6a3.js"
+  },
+  {
+    "url": "https://follow.art/_nuxt/D3quDe9M.js",
+    "status": 200,
+    "contentType": "text/javascript; charset=utf-8",
+    "filename": "resources/D3quDe9M.js-7c8144ff.js"
+  },
+  {
+    "url": "https://follow.art/_nuxt/Nuq5qwIZ.js",
+    "status": 200,
+    "contentType": "text/javascript; charset=utf-8",
+    "filename": "resources/Nuq5qwIZ.js-745ae10c.js"
+  },
+  {
+    "url": "https://follow.art/_nuxt/DP0KKhAu.js",
+    "status": 200,
+    "contentType": "text/javascript; charset=utf-8",
+    "filename": "resources/DP0KKhAu.js-f3510bdc.js"
+  },
+  {
+    "url": "https://follow.art/_ipx/v_1781268325088/images/landing/common/line.svg",
+    "status": 200,
+    "contentType": "image/svg+xml",
+    "filename": "resources/line.svg-58710415.svg"
+  },
+  {
+    "url": "https://follow.art/_nuxt/DJ9DjCKf.js",
+    "status": 200,
+    "contentType": "text/javascript; charset=utf-8",
+    "filename": "resources/DJ9DjCKf.js-82937af0.js"
+  },
+  {
+    "url": "https://follow.art/_ipx/v_1781268325088/images/landing/common/vortex.svg",
+    "status": 200,
+    "contentType": "image/svg+xml",
+    "filename": "resources/vortex.svg-c689f291.svg"
+  },
+  {
+    "url": "https://follow.art/_ipx/v_1781268325088/images/landing/common/emoji-smile.svg",
+    "status": 200,
+    "contentType": "image/svg+xml",
+    "filename": "resources/emoji-smile.svg-09edcf5c.svg"
+  },
+  {
+    "url": "https://follow.art/_ipx/v_1781268325088/images/landing/9.testimonials/speech-balloon.svg",
+    "status": 200,
+    "contentType": "image/svg+xml",
+    "filename": "resources/speech-balloon.svg-d82092ba.svg"
+  },
+  {
+    "url": "https://follow.art/_ipx/v_1781268325088/images/landing/common/star.svg",
+    "status": 200,
+    "contentType": "image/svg+xml",
+    "filename": "resources/star.svg-e535bac0.svg"
+  },
+  {
+    "url": "https://follow.art/_ipx/v_1781268325088/images/landing/common/flower.svg",
+    "status": 200,
+    "contentType": "image/svg+xml",
+    "filename": "resources/flower.svg-c3fbcac6.svg"
+  },
+  {
+    "url": "https://follow.art/_ipx/v_1781268325088/images/common/media-play.svg",
+    "status": 200,
+    "contentType": "image/svg+xml",
+    "filename": "resources/media-play.svg-8da2e2ab.svg"
+  },
+  {
+    "url": "https://follow.art/_ipx/v_1781268325088/images/landing/common/helix-decoration.svg",
+    "status": 200,
+    "contentType": "image/svg+xml",
+    "filename": "resources/helix-decoration.svg-b0569662.svg"
+  },
+  {
+    "url": "https://follow.art/_ipx/v_1781268325088/images/landing/common/promo-arrow.svg",
+    "status": 200,
+    "contentType": "image/svg+xml",
+    "filename": "resources/promo-arrow.svg-0d1a5f9c.svg"
+  },
+  {
+    "url": "https://follow.art/_ipx/v_1781268325088/images/landing/common/loop-arrows.svg",
+    "status": 200,
+    "contentType": "image/svg+xml",
+    "filename": "resources/loop-arrows.svg-3bd7c040.svg"
+  },
+  {
+    "url": "https://follow.art/_ipx/v_1781268325088&s_52x55/images/landing/common/star.svg",
+    "status": 200,
+    "contentType": "image/svg+xml",
+    "filename": "resources/star.svg-322b2a12.svg"
+  },
+  {
+    "url": "https://follow.art/_ipx/v_1781268325088/images/landing/common/the.svg",
+    "status": 200,
+    "contentType": "image/svg+xml",
+    "filename": "resources/the.svg-47522030.svg"
+  },
+  {
+    "url": "https://follow.art/_ipx/v_1781268325088&f_avif&s_1280x1280/images/landing/team/person-4.jpg",
+    "status": 200,
+    "contentType": "image/avif",
+    "filename": "resources/person-4.jpg-d1b46f1a.jpg"
+  },
+  {
+    "url": "https://follow.art/_ipx/v_1781268325088/images/common/usd-currency.svg",
+    "status": 200,
+    "contentType": "image/svg+xml",
+    "filename": "resources/usd-currency.svg-a19cf0a3.svg"
+  },
+  {
+    "url": "https://follow.art/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js",
+    "status": 200,
+    "contentType": "application/javascript",
+    "filename": "resources/email-decode.min.js-b902f7ed.js"
+  },
+  {
+    "url": "https://follow.art/_nuxt/DDeLs8Pd.js",
+    "status": 200,
+    "contentType": "text/javascript; charset=utf-8",
+    "filename": "resources/DDeLs8Pd.js-06b6e985.js"
+  },
+  {
+    "url": "https://follow.art/_payload.json?62b964ac-45ad-42ca-b8e1-85268cb61b00",
+    "status": 200,
+    "contentType": "application/json;charset=utf-8",
+    "filename": "resources/_payload.json-f7b8f0ba.json"
+  },
+  {
+    "url": "https://follow.art/_ipx/v_1781268325088&f_avif&s_1280x1280/images/landing/team/person-6.jpg",
+    "status": 200,
+    "contentType": "image/avif",
+    "filename": "resources/person-6.jpg-b02f3075.jpg"
+  },
+  {
+    "url": "https://follow.art/_ipx/v_1781268325088&f_avif&s_1280x1280/images/landing/team/person-1.jpg",
+    "status": 200,
+    "contentType": "image/avif",
+    "filename": "resources/person-1.jpg-66c78c05.jpg"
+  },
+  {
+    "url": "https://follow.art/_ipx/v_1781268325088&f_avif&s_1280x1280/images/landing/team/person-7.jpg",
+    "status": 200,
+    "contentType": "image/avif",
+    "filename": "resources/person-7.jpg-dcf3d16f.jpg"
+  },
+  {
+    "url": "https://follow.art/_ipx/v_1781268325088&f_avif&s_1280x1280/images/landing/team/person-5.jpg",
+    "status": 200,
+    "contentType": "image/avif",
+    "filename": "resources/person-5.jpg-d0432d6e.jpg"
+  },
+  {
+    "url": "https://follow.art/_ipx/v_1781268325088&s_398x440/images/landing/4.follow-art/cross.svg",
+    "status": 200,
+    "contentType": "image/svg+xml",
+    "filename": "resources/cross.svg-90fe60e1.svg"
+  },
+  {
+    "url": "https://follow.art/_ipx/v_1781268325088&f_avif&s_1280x1280/images/landing/team/person-3.jpg",
+    "status": 200,
+    "contentType": "image/avif",
+    "filename": "resources/person-3.jpg-62c3c1c5.jpg"
+  },
+  {
+    "url": "https://follow.art/_ipx/v_1781268325088&f_avif&s_1280x1280/images/landing/team/person-10.jpg",
+    "status": 200,
+    "contentType": "image/avif",
+    "filename": "resources/person-10.jpg-b266e685.jpg"
+  },
+  {
+    "url": "https://follow.art/_ipx/v_1781268325088&f_avif&s_1280x1280/images/landing/team/person-2.jpg",
+    "status": 200,
+    "contentType": "image/avif",
+    "filename": "resources/person-2.jpg-628f525d.jpg"
+  },
+  {
+    "url": "https://follow.art/_ipx/v_1781268325088&f_avif&s_1280x1280/images/landing/team/person-8.jpg",
+    "status": 200,
+    "contentType": "image/avif",
+    "filename": "resources/person-8.jpg-97ee9dfb.jpg"
+  },
+  {
+    "url": "https://follow.art/_ipx/v_1781268325088&f_avif&s_1280x1280/images/landing/team/person-9.jpg",
+    "status": 200,
+    "contentType": "image/avif",
+    "filename": "resources/person-9.jpg-f52c129b.jpg"
+  },
+  {
+    "url": "https://follow.art/_ipx/v_1781268325088/images/landing/10.join-us/us-word.svg",
+    "status": 200,
+    "contentType": "image/svg+xml",
+    "filename": "resources/us-word.svg-b954d087.svg"
+  },
+  {
+    "url": "https://follow.art/_ipx/v_1781268325088&f_avif&s_1280x1280/images/landing/10.join-us/trail-16.png",
+    "status": 200,
+    "contentType": "image/avif",
+    "filename": "resources/trail-16.png-b108d5e6.png"
+  },
+  {
+    "url": "https://follow.art/_ipx/v_1781268325088&f_avif&s_1280x1280/images/landing/10.join-us/trail-1.png",
+    "status": 200,
+    "contentType": "image/avif",
+    "filename": "resources/trail-1.png-37b1bdfc.png"
+  },
+  {
+    "url": "https://follow.art/_ipx/v_1781268325088&f_avif&s_1280x1280/images/landing/10.join-us/trail-2.png",
+    "status": 200,
+    "contentType": "image/avif",
+    "filename": "resources/trail-2.png-12c8fcf5.png"
+  },
+  {
+    "url": "https://follow.art/_ipx/v_1781268325088&f_avif&s_1280x1280/images/landing/10.join-us/trail-3.png",
+    "status": 200,
+    "contentType": "image/avif",
+    "filename": "resources/trail-3.png-17571b59.png"
+  },
+  {
+    "url": "https://follow.art/_ipx/v_1781268325088&f_avif&s_1280x1280/images/landing/10.join-us/trail-15.png",
+    "status": 200,
+    "contentType": "image/avif",
+    "filename": "resources/trail-15.png-993b98f0.png"
+  },
+  {
+    "url": "https://follow.art/_ipx/v_1781268325088&f_avif&s_1280x1280/images/landing/10.join-us/trail-9.png",
+    "status": 200,
+    "contentType": "image/avif",
+    "filename": "resources/trail-9.png-32559aa1.png"
+  },
+  {
+    "url": "https://follow.art/_ipx/v_1781268325088&f_avif&s_1280x1280/images/landing/10.join-us/trail-12.png",
+    "status": 200,
+    "contentType": "image/avif",
+    "filename": "resources/trail-12.png-bb8eb893.png"
+  },
+  {
+    "url": "https://follow.art/_ipx/v_1781268325088&f_avif&s_1280x1280/images/landing/10.join-us/trail-6.png",
+    "status": 200,
+    "contentType": "image/avif",
+    "filename": "resources/trail-6.png-5800fe91.png"
+  },
+  {
+    "url": "https://follow.art/_ipx/v_1781268325088&f_avif&s_1280x1280/images/landing/10.join-us/trail-10.png",
+    "status": 200,
+    "contentType": "image/avif",
+    "filename": "resources/trail-10.png-30622273.png"
+  },
+  {
+    "url": "https://follow.art/_ipx/v_1781268325088&f_avif&s_1280x1280/images/landing/10.join-us/trail-18.png",
+    "status": 200,
+    "contentType": "image/avif",
+    "filename": "resources/trail-18.png-63f10d16.png"
+  },
+  {
+    "url": "https://follow.art/_ipx/v_1781268325088&f_avif&s_1280x1280/images/landing/10.join-us/trail-13.png",
+    "status": 200,
+    "contentType": "image/avif",
+    "filename": "resources/trail-13.png-9b8e3118.png"
+  },
+  {
+    "url": "https://follow.art/_ipx/v_1781268325088&f_avif&s_1280x1280/images/landing/10.join-us/trail-7.png",
+    "status": 200,
+    "contentType": "image/avif",
+    "filename": "resources/trail-7.png-89738dd3.png"
+  },
+  {
+    "url": "https://follow.art/_ipx/v_1781268325088&f_avif&s_1280x1280/images/landing/10.join-us/trail-14.png",
+    "status": 200,
+    "contentType": "image/avif",
+    "filename": "resources/trail-14.png-fdb184bc.png"
+  },
+  {
+    "url": "https://follow.art/_ipx/v_1781268325088&f_avif&s_1280x1280/images/landing/10.join-us/trail-11.png",
+    "status": 200,
+    "contentType": "image/avif",
+    "filename": "resources/trail-11.png-bbc175e7.png"
+  },
+  {
+    "url": "https://follow.art/_ipx/v_1781268325088&f_avif&s_1280x1280/images/landing/10.join-us/trail-4.png",
+    "status": 200,
+    "contentType": "image/avif",
+    "filename": "resources/trail-4.png-3e2ef7c3.png"
+  },
+  {
+    "url": "https://follow.art/_ipx/v_1781268325088&f_avif&s_1280x1280/images/landing/10.join-us/trail-8.png",
+    "status": 200,
+    "contentType": "image/avif",
+    "filename": "resources/trail-8.png-127b30ab.png"
+  },
+  {
+    "url": "https://follow.art/_ipx/v_1781268325088&f_avif&s_1280x1280/images/landing/10.join-us/trail-5.png",
+    "status": 200,
+    "contentType": "image/avif",
+    "filename": "resources/trail-5.png-00a43e58.png"
+  },
+  {
+    "url": "https://follow.art/_ipx/v_1781268325088&f_avif&s_1280x1280/images/landing/10.join-us/trail-17.png",
+    "status": 200,
+    "contentType": "image/avif",
+    "filename": "resources/trail-17.png-9648e209.png"
+  },
+  {
+    "url": "https://follow.art/fonts/Hardbop-Bold.otf",
+    "status": 200,
+    "contentType": "font/otf",
+    "filename": "resources/Hardbop-Bold.otf-33368ce9.otf"
+  },
+  {
+    "url": "https://follow.art/fonts/HeadingNow-73Book.otf",
+    "status": 200,
+    "contentType": "font/otf",
+    "filename": "resources/HeadingNow-73Book.otf-780633c7.otf"
+  },
+  {
+    "url": "https://follow.art/_nuxt/index.nAuFQWrJ.css",
+    "status": 200,
+    "contentType": "text/css; charset=utf-8",
+    "filename": "resources/index.nAuFQWrJ.css-b50dfb63.css"
+  },
+  {
+    "url": "https://follow.art/cdn-cgi/challenge-platform/scripts/jsd/main.js",
+    "status": 302,
+    "error": "response.body: Response body is unavailable for redirect responses"
+  },
+  {
+    "url": "https://follow.art/cdn-cgi/rum?",
+    "status": 204,
+    "contentType": "text/plain",
+    "filename": "resources/rum-922bf751.bin"
+  },
+  {
+    "url": "https://follow.art/cdn-cgi/challenge-platform/h/b/scripts/jsd/25e6c66701a0/main.js?",
+    "status": 200,
+    "contentType": "application/javascript; charset=UTF-8",
+    "filename": "resources/main.js-0d02f359.js"
+  },
+  {
+    "url": "https://follow.art/_nuxt/Landing1IntroWebGl.BOCMvKyh.css",
+    "status": 200,
+    "contentType": "text/css; charset=utf-8",
+    "filename": "resources/Landing1IntroWebGl.BOCMvKyh.css-0569f535.css"
+  },
+  {
+    "url": "https://follow.art/_nuxt/Landing2GetSeenWebGl.RmO3LY2-.css",
+    "status": 200,
+    "contentType": "text/css; charset=utf-8",
+    "filename": "resources/Landing2GetSeenWebGl.RmO3LY2-.css-e7f3c385.css"
+  },
+  {
+    "url": "https://follow.art/_nuxt/DiPUQiqe.js",
+    "status": 200,
+    "contentType": "text/javascript; charset=utf-8",
+    "filename": "resources/DiPUQiqe.js-3aa2f506.js"
+  },
+  {
+    "url": "https://follow.art/manifest/favicon-96x96.png",
+    "status": 200,
+    "contentType": "image/webp",
+    "filename": "resources/favicon-96x96.png-eff6c615.png"
+  },
+  {
+    "url": "https://follow.art/cdn-cgi/challenge-platform/h/b/jsd/oneshot/25e6c66701a0/0.4066928405916531:1782781823:ZolHE6X-8N2_JmlvSeyFYllyfFv8WqRvEZLPps8Qmzs/a1398c31dc5aed3e",
+    "status": 200,
+    "contentType": "text/plain; charset=UTF-8",
+    "filename": "resources/a1398c31dc5aed3e-d0ac7582.bin"
+  },
+  {
+    "url": "https://follow.art/_nuxt/Landing9TestimonialsWebGl.RzTllNCW.css",
+    "status": 200,
+    "contentType": "text/css; charset=utf-8",
+    "filename": "resources/Landing9TestimonialsWebGl.RzTllNCW.css-1a322569.css"
+  },
+  {
+    "url": "https://follow.art/_nuxt/Landing7ConnectoryWebGl.Bm0q7C44.css",
+    "status": 200,
+    "contentType": "text/css; charset=utf-8",
+    "filename": "resources/Landing7ConnectoryWebGl.Bm0q7C44.css-2da38863.css"
+  },
+  {
+    "url": "https://follow.art/_nuxt/Landing5NexusWebGl.DUcfhe4o.css",
+    "status": 200,
+    "contentType": "text/css; charset=utf-8",
+    "filename": "resources/Landing5NexusWebGl.DUcfhe4o.css-956f637b.css"
+  },
+  {
+    "url": "https://follow.art/_ipx/v_1781268325088&w_1050&f_avif/images/landing/1.intro/webgl/Card-2.png",
+    "status": 200,
+    "contentType": "image/avif",
+    "filename": "resources/Card-2.png-fb722948.png"
+  },
+  {
+    "url": "https://follow.art/_ipx/v_1781268325088&w_1050&f_avif/images/landing/1.intro/webgl/Card-1.png",
+    "status": 200,
+    "contentType": "image/avif",
+    "filename": "resources/Card-1.png-6af297fb.png"
+  },
+  {
+    "url": "https://follow.art/_ipx/v_1781268325088&w_1050&f_avif/images/landing/1.intro/webgl/Card-3.png",
+    "status": 200,
+    "contentType": "image/avif",
+    "filename": "resources/Card-3.png-6750a6c7.png"
+  },
+  {
+    "url": "https://follow.art/_ipx/v_1781268325088&w_1050&f_avif/images/landing/1.intro/webgl/Card-4.png",
+    "status": 200,
+    "contentType": "image/avif",
+    "filename": "resources/Card-4.png-8ba450cf.png"
+  },
+  {
+    "url": "https://follow.art/_nuxt/DkXlJO7O.js",
+    "status": 200,
+    "contentType": "text/javascript; charset=utf-8",
+    "filename": "resources/DkXlJO7O.js-f54d3f16.js"
+  },
+  {
+    "url": "https://follow.art/_nuxt/D9e1apFB.js",
+    "status": 200,
+    "contentType": "text/javascript; charset=utf-8",
+    "filename": "resources/D9e1apFB.js-7f96a3b7.js"
+  },
+  {
+    "url": "https://follow.art/_nuxt/CRzV2p0b.js",
+    "status": 200,
+    "contentType": "text/javascript; charset=utf-8",
+    "filename": "resources/CRzV2p0b.js-26b50c44.js"
+  },
+  {
+    "url": "https://follow.art/_nuxt/DUxOTfN7.js",
+    "status": 200,
+    "contentType": "text/javascript; charset=utf-8",
+    "filename": "resources/DUxOTfN7.js-32d53e0f.js"
+  },
+  {
+    "url": "https://follow.art/_nuxt/C6puAR5C.js",
+    "status": 200,
+    "contentType": "text/javascript; charset=utf-8",
+    "filename": "resources/C6puAR5C.js-9b26ea57.js"
+  },
+  {
+    "url": "https://follow.art/_nuxt/si6jlswl.js",
+    "status": 200,
+    "contentType": "text/javascript; charset=utf-8",
+    "filename": "resources/si6jlswl.js-05296566.js"
+  },
+  {
+    "url": "https://follow.art/_nuxt/Wemf4Psx.js",
+    "status": 200,
+    "contentType": "text/javascript; charset=utf-8",
+    "filename": "resources/Wemf4Psx.js-24b5af31.js"
+  },
+  {
+    "url": "https://follow.art/_nuxt/qquLCMVA.js",
+    "status": 200,
+    "contentType": "text/javascript; charset=utf-8",
+    "filename": "resources/qquLCMVA.js-4566ed55.js"
+  },
+  {
+    "url": "https://follow.art/_nuxt/C4ipafMf.js",
+    "status": 200,
+    "contentType": "text/javascript; charset=utf-8",
+    "filename": "resources/C4ipafMf.js-201f3a47.js"
+  },
+  {
+    "url": "https://follow.art/_ipx/v_1781268325088&w_1050&f_avif/images/landing/1.intro/webgl/Card-5.png",
+    "status": 200,
+    "contentType": "image/avif",
+    "filename": "resources/Card-5.png-cb94cf0c.png"
+  },
+  {
+    "url": "https://follow.art/_ipx/v_1781268325088&w_1050&f_avif/images/landing/1.intro/webgl/Card-6.png",
+    "status": 200,
+    "contentType": "image/avif",
+    "filename": "resources/Card-6.png-e1a62b97.png"
+  },
+  {
+    "url": "https://follow.art/_ipx/v_1781268325088&w_1050&f_avif/images/landing/1.intro/webgl/Card-7.png",
+    "status": 200,
+    "contentType": "image/avif",
+    "filename": "resources/Card-7.png-ce3a5ccf.png"
+  },
+  {
+    "url": "https://follow.art/_ipx/v_1781268325088&w_1050&f_avif/images/landing/1.intro/webgl/Card-8.png",
+    "status": 200,
+    "contentType": "image/avif",
+    "filename": "resources/Card-8.png-92305bc1.png"
+  },
+  {
+    "url": "https://follow.art/_ipx/v_1781268325088&w_1050&f_avif/images/landing/1.intro/webgl/Card-9.png",
+    "status": 200,
+    "contentType": "image/avif",
+    "filename": "resources/Card-9.png-61d7ea01.png"
+  },
+  {
+    "url": "https://follow.art/_nuxt/icons.Nw0-T41p.svg",
+    "status": 200,
+    "contentType": "image/svg+xml",
+    "filename": "resources/icons.Nw0-T41p.svg-d3c57cd9.svg"
+  },
+  {
+    "url": "https://follow.art/images/landing/2.get-seen/image.png",
+    "status": 200,
+    "contentType": "image/webp",
+    "filename": "resources/image.png-be82d484.png"
+  },
+  {
+    "url": "https://follow.art/_ipx/v_1781268325088&w_2920&f_avif/images/landing/9.testimonials/Review-2.png",
+    "status": 200,
+    "contentType": "image/avif",
+    "filename": "resources/Review-2.png-ec1f3d2f.png"
+  },
+  {
+    "url": "https://follow.art/_ipx/v_1781268325088&w_2920&f_avif/images/landing/9.testimonials/Review-1.png",
+    "status": 200,
+    "contentType": "image/avif",
+    "filename": "resources/Review-1.png-2920eed6.png"
+  },
+  {
+    "url": "https://follow.art/_ipx/v_1781268325088&w_2920&f_avif/images/landing/9.testimonials/Review-3.png",
+    "status": 200,
+    "contentType": "image/avif",
+    "filename": "resources/Review-3.png-06ced1d0.png"
+  },
+  {
+    "url": "https://follow.art/_ipx/v_1781268325088&w_2920&f_avif/images/landing/9.testimonials/Review-8.png",
+    "status": 200,
+    "contentType": "image/avif",
+    "filename": "resources/Review-8.png-07ca8760.png"
+  },
+  {
+    "url": "https://follow.art/_ipx/v_1781268325088&w_2920&f_avif/images/landing/9.testimonials/Review-5.png",
+    "status": 200,
+    "contentType": "image/avif",
+    "filename": "resources/Review-5.png-8ab83eab.png"
+  },
+  {
+    "url": "https://follow.art/_ipx/v_1781268325088&w_2920&f_avif/images/landing/9.testimonials/Review-6.png",
+    "status": 200,
+    "contentType": "image/avif",
+    "filename": "resources/Review-6.png-df06516d.png"
+  },
+  {
+    "url": "https://follow.art/_ipx/v_1781268325088&w_2920&f_avif/images/landing/9.testimonials/Review-7.png",
+    "status": 200,
+    "contentType": "image/avif",
+    "filename": "resources/Review-7.png-a0e38852.png"
+  },
+  {
+    "url": "https://follow.art/_ipx/v_1781268325088&w_2920&f_avif/images/landing/9.testimonials/Review-4.png",
+    "status": 200,
+    "contentType": "image/avif",
+    "filename": "resources/Review-4.png-6a6d7241.png"
+  },
+  {
+    "url": "https://follow.art/_ipx/v_1781268325088&w_1170&f_avif/images/landing/3.nexus/card-1.png",
+    "status": 200,
+    "contentType": "image/avif",
+    "filename": "resources/card-1.png-7ebba71c.png"
+  },
+  {
+    "url": "https://follow.art/_ipx/v_1781268325088&w_2920&f_avif/images/landing/7.connectory/image.png",
+    "status": 200,
+    "contentType": "image/avif",
+    "filename": "resources/image.png-84487fa2.png"
+  },
+  {
+    "url": "https://follow.art/_ipx/v_1781268325088&w_1170&f_avif/images/landing/3.nexus/card-2.png",
+    "status": 200,
+    "contentType": "image/avif",
+    "filename": "resources/card-2.png-f56ced6c.png"
+  }
+]

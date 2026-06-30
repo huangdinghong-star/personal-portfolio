@@ -1,0 +1,13 @@
+{
+  "name": "follow-art-recovery",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "capture": "node tools/scrape-follow-art.js",
+    "build:snapshot": "node tools/build-static-snapshot.js",
+    "start": "node tools/static-server.js"
+  },
+  "dependencies": {
+    "playwright-core": "^1.61.1"
+  }
+}
